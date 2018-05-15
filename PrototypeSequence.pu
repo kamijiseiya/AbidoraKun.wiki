@@ -1,0 +1,107 @@
+@startuml
+title プロトタイプシーケンス図
+hide footbox
+
+Actor "an User" as User
+participant "システム" as system
+participant "取引所A" as exchangeA
+participant "取引所B" as exchangeB
+
+
+activate User
+activate exchangeA
+activate exchangeB
+User -> system : 起動開始
+
+activate system
+User --> system : "取引所APIの登録"
+deactivate User
+
+
+
+loop while True
+
+	system -> exchangeA : 取引所Aの取引情報要求
+	activate system
+	activate exchangeA
+	system -> exchangeB : 取引所Bの取引情報要求
+	activate exchangeB
+
+	system <-- exchangeA : "取引所Aの取引情報を返却"
+	deactivate exchangeA
+	system <-- exchangeB : "取引所Bの取引情報を返却"
+	deactivate exchangeB
+	deactivate system
+
+
+
+	system -> system : 取引所Aと取引所Bの価格差を求める
+
+
+	alt (取引所Aの売値-取引所Bの買値) < (取引所Bの売値-取引所Aの買値)
+		system -> exchangeB : 買い注文要求
+		activate exchangeB
+		exchangeB -> exchangeB : XRPを購入
+		system <-- exchangeB : "購入情報をシステムに返却"
+		system -> exchangeB : 送金要求
+		exchangeA <- exchangeB : XRPを送金する
+		activate exchangeA
+		system <-- exchangeB : "送金情報をシステムに返却"
+		system <-- exchangeA : "送金されたXRPを受け取ったことをシステムに返却"
+		system -> exchangeA : 売り注文要求
+		exchangeA -> exchangeA : XRPを売却する
+		system <-- exchangeA : "購入情報を返却"
+		deactivate exchangeB
+		deactivate exchangeA
+	else (取引所Aの売値-取引所Bの買値) > (取引所Bの売値-取引所Aの買値)
+		system -> exchangeA : 買い注文要求
+		activate exchangeA
+		exchangeA -> exchangeA : XRPを購入
+		system <-- exchangeA : "購入情報をシステムに返却"
+		system -> exchangeA : 送金要求
+		exchangeA -> exchangeB : XRPを送金する
+		activate exchangeB
+		system <-- exchangeA : "送金情報をシステムに返却"
+		system <-- exchangeB : "送金されたXRPを受け取ったことをシステムに返却"
+		system -> exchangeB : 売り注文要求
+		exchangeB -> exchangeB : XRPを売却する
+		activate exchangeB
+		system <-- exchangeB : "購入情報を返却"
+		deactivate exchangeA
+		deactivate exchangeB
+	else  (取引所Aの売値-取引所Bの買値) == (取引所Bの売値-取引所Aの買値)
+		note over system, exchangeB
+			(取引所Aの売値-取引所Bの買値) と (取引所Bの売値-取引所Aの買値)が等しい場合
+			取引すると手数料がかかるだけなので取引を行わない。
+		end note
+	end
+
+
+	system -> system : 取引情報をまとめる
+	User <-- system : "取引情報をUserに通知"
+	activate User
+	deactivate User
+
+	break 口座残高<初期口座残高または、Userからシステムに停止要求があった場合
+		opt Userからシステムに停止要求があった場合
+			User -> system : システム停止要求
+			activate User
+			deactivate User
+		end
+		system -> system : loopを停止
+		User <-- system : "loopを中断したことをUserに通知"
+		activate User
+		deactivate User
+		system -> system : システム停止要求
+		system -> system : システムを停止させる。
+		deactivate system
+	end	
+end
+deactivate system
+
+
+
+deactivate system
+deactivate system
+deactivate User
+@enduml
