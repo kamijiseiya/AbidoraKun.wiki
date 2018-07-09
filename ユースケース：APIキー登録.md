@@ -49,4 +49,5 @@
 5. 大政さんは2からやり直す。
 
 ### 4.ユースケース図
-![ユースケース図](https://i.imgur.com/ZXS774b.png "AIPキー登録")
+![ユースケース図](https://i.imgur.com/ZXS774b.png "AIPキー登録")  
+### Python
