@@ -1,6 +1,6 @@
 # リップルを用いた自動裁定取引システム   
  送金速度の速いリップルを用いた裁定取引を自動化する。  
-## How To Install
+## ユースケース一覧
 
 - [ユースケース](https://github.com/kamijiseiya/cash-cow/wiki/ユースケース一覧)
   - [APIキー登録](https://github.com/kamijiseiya/cash-cow/wiki/ユースケース：APIキー登録)  
