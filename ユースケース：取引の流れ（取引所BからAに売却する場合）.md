@@ -57,6 +57,6 @@
 9.システムは取引所Aでリップルを売却する。  
 10.システムは終了する。
 
-### 4.　ユースケース図
+### ユースケース図
 
 ![ユースケース図](http://www.plantuml.com/plantuml/png/PL9DIiD06Dr_f_Z8gbsq1t1HwXd40yHssWxzIKb6K4JeJD0YLKInYhgf5BjmKQYr5Y7KmumJqbkOPAACTHCUx_lUU_C-KlQOxRBzTWiOPIs2qfz8Fv3YGugP1kfnZZbrUQk2eUJJSC6bECy3U4tQwTgktSQkNMdQTRB33cEzIoeCMgJ6a3deqdg3OPKc97Kw00rQ9LXp7BRd701iLvZZelKJ-Hv_BRGztFM82v3PegMpmxEUXNW4YBclrLCu2gBF6tNnba-8Q1wea-SKhdjytRzAeHg_fWl7XbVKVr63OJJcQlgGTHBBfAr_AltHtu1alhhBOw7mBtA3m6AnzAjQJgMu3cT22Yx5m5ZUc6XZu-aQQhEiHpJXyNuwDGajrOmnrDAijo7LX24rJvCS6mkbpT9R62sMyQaalu_V2cNIgSO_oJS0 "取引の流れ")
