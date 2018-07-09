@@ -3,7 +3,7 @@
 ## 作品について  
 - [作品概要](https://github.com/kamijiseiya/cash-cow/wiki/作品概要)  
 - [取引の流れ](https://github.com/kamijiseiya/cash-cow/wiki/取引の流れ)  
-  - [シーケンス図](https://github.com/kamijiseiya/cash-cow/wiki/シーケンス図 )  
+  - [シーケンス図](https://github.com/kamijiseiya/cash-cow/wiki/シーケンス図(プロトタイプの裁定取引シーケンス図) )  
 
 - [デザイン](https://github.com/kamijiseiya/cash-cow/wiki/デザイン)   
 ## 開発について  
