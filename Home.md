@@ -16,4 +16,8 @@
   - [取引所AからBに売却する場合](https://github.com/kamijiseiya/cash-cow/wiki/ユースケース：取引の流れ（取引所AからBに売却する場合）)  
       - [ユースケース図](https://github.com/kamijiseiya/cash-cow/wiki/ユースケース：取引の流れ（取引所AからBに売却する場合）#ユースケース図)   
   - [取引所BからAに売却する場合](https://github.com/kamijiseiya/cash-cow/wiki/ユースケース：取引の流れ（取引所BからAに売却する場合）)  
-     - [ユースケース図](https://github.com/kamijiseiya/cash-cow/wiki/ユースケース：取引の流れ（取引所BからAに売却する場合）#ユースケース図)   
+     - [ユースケース図](https://github.com/kamijiseiya/cash-cow/wiki/ユースケース：取引の流れ（取引所BからAに売却する場合）#ユースケース図)  
+## 新規メンバーに対して  
+ - [議事録リスト](https://github.com/kamijiseiya/cash-cow/wiki/議事録リスト)  
+ - [gitのエラーに対する処理](https://github.com/kamijiseiya/cash-cow/wiki/gitのエラーに対する処理)  
+ - [pylintのエラーの対処方法](https://github.com/kamijiseiya/cash-cow/wiki/pylintのエラーの対処方法)   
