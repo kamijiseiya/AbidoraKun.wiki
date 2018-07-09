@@ -7,7 +7,7 @@
 ## 開発について  
 - [開発計画](https://github.com/kamijiseiya/cash-cow/wiki/開発計画)  
 - [開発環境](https://github.com/kamijiseiya/cash-cow/wiki/開発環境)  
-- [開発技術]((https://github.com/kamijiseiya/cash-cow/wiki/開発環境) ) 
+- [開発技術](https://github.com/kamijiseiya/cash-cow/wiki/開発環境) 
 ## ユースケース一覧
 
 - [ユースケース](https://github.com/kamijiseiya/cash-cow/wiki/ユースケース一覧)
