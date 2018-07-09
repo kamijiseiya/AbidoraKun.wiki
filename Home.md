@@ -1,5 +1,13 @@
 # リップルを用いた自動裁定取引システム   
- 送金速度の速いリップルを用いた裁定取引を自動化する。  
+ 送金速度の速いリップルを用いた裁定取引を自動化する。   
+## 作品について  
+- [作品概要](https://github.com/kamijiseiya/cash-cow/wiki/作品概要)  
+- [取引の流れ](https://github.com/kamijiseiya/cash-cow/wiki/取引の流れ) 
+- [デザイン](https://github.com/kamijiseiya/cash-cow/wiki/デザイン)   
+## 開発について  
+- [開発計画](https://github.com/kamijiseiya/cash-cow/wiki/開発計画)  
+- [開発環境](https://github.com/kamijiseiya/cash-cow/wiki/開発環境)  
+- [開発技術]((https://github.com/kamijiseiya/cash-cow/wiki/開発環境) ) 
 ## ユースケース一覧
 
 - [ユースケース](https://github.com/kamijiseiya/cash-cow/wiki/ユースケース一覧)
