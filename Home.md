@@ -1,5 +1,7 @@
 # リップルを用いた自動裁定取引システム   
  Welcome to the ccxt wiki! 
+## 一般情報
+  - [対応取引所](https://github.com/kamijiseiya/cash-cow/wiki/対応取引所) 
 ## 作品について  
 - [作品概要](https://github.com/kamijiseiya/cash-cow/wiki/作品概要)  
 - [取引の流れ](https://github.com/kamijiseiya/cash-cow/wiki/取引の流れ)  
